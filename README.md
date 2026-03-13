@@ -21,3 +21,4 @@ Se agregó un efecto cuando el usuario pasa el mouse sobre los botones utilizand
 ### Nota
 
 Por el tiempo no alcancé a acomodar las imágenes en una carpeta, por lo que los archivos quedan desordenados.
+
